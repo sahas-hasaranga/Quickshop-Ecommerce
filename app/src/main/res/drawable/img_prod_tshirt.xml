@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#FDF2F8"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- T-Shirt -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M78,35 L68,30 C66,35 54,35 52,30 L42,35 L28,45 L38,58 L46,52 L46,90 L74,90 L74,52 L82,58 L92,45 Z" />
+</vector>

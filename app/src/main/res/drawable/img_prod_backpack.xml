@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#F0FDFA"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- Backpack Top Handle -->
+    <path
+        android:strokeColor="#0F766E"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M52,38 C52,28 68,28 68,38" />
+    <!-- Backpack Body -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M40,40 H80 A12,12 0 0,1 92,52 V82 A8,8 0 0,1 84,90 H36 A8,8 0 0,1 28,82 V52 A12,12 0 0,1 40,40 Z" />
+    <!-- Front Pocket -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M42,65 H78 A4,4 0 0,1 82,69 V84 A4,4 0 0,1 78,88 H42 A4,4 0 0,1 38,84 V69 A4,4 0 0,1 42,65 Z" />
+</vector>

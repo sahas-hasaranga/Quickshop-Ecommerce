@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- Running Shoe Sole -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M25,82 C30,86 95,86 100,82 C100,82 102,74 95,74 L25,74 Z" />
+    <!-- Shoe Upper Body -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M30,74 C35,60 50,50 65,54 L85,62 C95,65 98,72 95,74 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M55,56 L65,65" />
+</vector>

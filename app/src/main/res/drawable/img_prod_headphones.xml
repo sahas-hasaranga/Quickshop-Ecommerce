@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#EEF2FF"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- Headphones Arc -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M35,65 C35,40 85,40 85,65" />
+    <!-- Earcups -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M28,60 A8,14 0 0,0 28,82 A8,14 0 0,0 28,60 Z" />
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M92,60 A8,14 0 0,0 92,82 A8,14 0 0,0 92,60 Z" />
+    <!-- Cushions -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M32,63 A5,11 0 0,0 32,79 A5,11 0 0,0 32,63 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M88,63 A5,11 0 0,0 88,79 A5,11 0 0,0 88,63 Z" />
+</vector>

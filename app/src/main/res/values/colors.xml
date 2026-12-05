@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary & Secondary Colors -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="accent">#10B981</color>
+    <color name="accent_light">#D1FAE5</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#EF4444</color>
+
+    <!-- Neutral Colors -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="border">#E2E8F0</color>
+    <color name="divider">#F1F5F9</color>
+
+    <!-- UI Accents -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="star_amber">#FBBF24</color>
+    <color name="discount_red">#DC2626</color>
+    <color name="discount_bg">#FEE2E2</color>
+    <color name="in_stock_green">#059669</color>
+    <color name="out_of_stock_gray">#9CA3AF</color>
+
+    <!-- Banner Gradients -->
+    <color name="banner_gradient_start">#1E40AF</color>
+    <color name="banner_gradient_end">#7C3AED</color>
+    <color name="banner_2_start">#047857</color>
+    <color name="banner_2_end">#0D9488</color>
+</resources>

@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- Coffee Cup -->
+    <path
+        android:fillColor="#78350F"
+        android:pathData="M40,46 H80 L76,80 A12,12 0 0,1 64,90 H56 A12,12 0 0,1 44,80 Z" />
+    <!-- Handle -->
+    <path
+        android:strokeColor="#78350F"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"
+        android:pathData="M78,54 C88,54 88,72 75,74" />
+    <!-- Steam -->
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M52,38 C50,34 54,30 52,26 M62,40 C60,34 64,30 62,24 M72,38 C70,34 74,30 72,26" />
+</vector>

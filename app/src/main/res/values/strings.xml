@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickShop</string>
+    <string name="slogan">Your Ultimate Mobile Marketplace</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">My Orders</string>
+
+    <!-- Search & Filter -->
+    <string name="search_hint">Search products, brands, categories...</string>
+    <string name="all_categories">All Items</string>
+    <string name="popular_products">Popular Products</string>
+    <string name="special_deals">Special Deals For You</string>
+    <string name="view_all">View All</string>
+
+    <!-- Product Details -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="description">Description</string>
+    <string name="select_size">Select Size</string>
+    <string name="in_stock">In Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="reviews">Reviews</string>
+
+    <!-- Cart & Checkout -->
+    <string name="my_cart">My Shopping Cart</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="delivery_fee">Delivery Fee</string>
+    <string name="discount">Discount</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="apply_promo">Apply Coupon</string>
+    <string name="empty_cart_title">Your Cart is Empty!</string>
+    <string name="empty_cart_msg">Looks like you haven\'t added any items yet.</string>
+    <string name="start_shopping">Start Shopping</string>
+
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="shipping_address">Shipping Address</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="cash_on_delivery">Cash on Delivery (COD)</string>
+    <string name="card_payment">Credit / Debit Card</string>
+    <string name="wallet_payment">Mobile Wallet / UPI</string>
+    <string name="place_order">Place Order</string>
+
+    <!-- Success -->
+    <string name="order_success_title">Order Placed Successfully!</string>
+    <string name="order_success_msg">Thank you for your purchase. We have received your order.</string>
+    <string name="view_orders">View Orders</string>
+    <string name="back_to_home">Back to Home</string>
+</resources>

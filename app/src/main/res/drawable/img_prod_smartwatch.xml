@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#ECFDF5"
+        android:pathData="M60,10 A50,50 0 1,0 60,110 A50,50 0 1,0 60,10 Z" />
+    <!-- Straps -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M48,15 L72,15 L72,40 L48,40 Z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M48,80 L72,80 L72,105 L48,105 Z" />
+    <!-- Watch Body -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M40,38 H80 A12,12 0 0,1 92,50 V70 A12,12 0 0,1 80,82 H40 A12,12 0 0,1 28,70 V50 A12,12 0 0,1 40,38 Z" />
+    <!-- Watch Display -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M44,44 H76 A6,6 0 0,1 82,50 V70 A6,6 0 0,1 76,76 H44 A6,6 0 0,1 38,70 V50 A6,6 0 0,1 44,44 Z" />
+</vector>
